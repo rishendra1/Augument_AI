@@ -1,0 +1,17 @@
+# Web app
+Flask>=3.0,<4.0
+Flask-WTF>=1.2,<2.0
+Pillow>=10.0,<13.0
+numpy>=1.26,<3.0
+requests>=2.31
+# best.pt YOLO inference (CPU is enough)
+torch>=2.2
+torchvision>=0.17
+ultralytics>=8.3,<9.0
+opencv-python-headless>=4.7,<5.0
+# Optional separate inference API (inference_api.py)
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+# Tests
+pytest>=8.0

@@ -1,0 +1,19 @@
+{
+  "currency": "INR",
+  "symbol": "₹",
+  "inr_per_usd": 83,
+  "version": "illustrative-inr-v2",
+  "source": "Illustrative student-project base rates per damage class (Minor severity). Not researched workshop or insurance prices.",
+  "severity_thresholds_pct": {"moderate": 2.0, "severe": 10.0},
+  "severity_multipliers": {"Minor": 1.0, "Moderate": 1.5, "Severe": 2.25},
+  "rates": {
+    "Broken part":  {"low": 5000, "high": 25000},
+    "Corrosion":    {"low": 3000, "high": 15000},
+    "Cracked":      {"low": 3000, "high": 12000},
+    "Dent":         {"low": 2000, "high": 8000},
+    "Flaking":      {"low": 1500, "high": 6000},
+    "Missing part": {"low": 6000, "high": 30000},
+    "Paint chip":   {"low": 800,  "high": 3000},
+    "Scratch":      {"low": 1500, "high": 6000}
+  }
+}
